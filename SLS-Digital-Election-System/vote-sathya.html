@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vote — Sathya Group | SLS Digital Election System</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="site-header" class="site-header"></header>
+
+<main>
+  <div class="wrap">
+
+    <section id="loading-step">
+      <p style="text-align:center;color:var(--ink-soft);padding:60px 0;">Loading ballot...</p>
+    </section>
+
+    <section id="closed-step" style="display:none;text-align:center;">
+      <div class="hero" style="padding-top:8px;">
+        <h1 id="closed-heading">Voting Is Not Currently Open</h1>
+        <p id="closed-message">Please check back once the election committee opens voting.</p>
+      </div>
+      <div class="actions"><a href="index.html" class="btn btn-outline">Back to Home</a></div>
+    </section>
+
+    <section id="ballot-step" style="display:none;">
+      <div class="hero" style="padding-top:8px;padding-bottom:16px;">
+        <div class="eyebrow">Sathya Group Ballot — Sathya Group Students Only</div>
+        <h1 id="race-title">Sathya Group</h1>
+      </div>
+      <div id="ballot-alert"></div>
+      <form id="ballot-form">
+        <div class="race-layout">
+          <ul class="candidate-list" id="candidate-list"></ul>
+          <div class="submit-panel">
+            <button type="submit" class="btn btn-gold" id="submit-ballot" disabled>Submit Vote</button>
+            <p class="hint mono">Select a candidate, then submit</p>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section id="done-step" style="display:none;text-align:center;">
+      <div class="seal"><img src="images/logo.png" alt="SLS Scholars School official crest"></div>
+      <div class="seal-caption">Vote Cast &amp; Recorded</div>
+      <h1>Thank you for voting!</h1>
+      <p>Your ballot has been recorded securely and anonymously.</p>
+      <p class="mono" id="countdown-msg" style="font-size:0.85rem;"></p>
+      <div class="actions"><button id="next-voter-btn" class="btn btn-primary">Next Voter &rarr;</button></div>
+    </section>
+
+  </div>
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="js/app.js"></script>
+<script>window.RACE_SCOPE = "Sathya Group";</script>
+<script src="js/vote-shared.js"></script>
+</body>
+</html>

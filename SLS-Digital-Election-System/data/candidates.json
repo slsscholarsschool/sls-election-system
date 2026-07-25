@@ -1,0 +1,74 @@
+{
+  "electionTitle": "SLS Scholars School Elections 2026",
+  "positions": [
+    {
+      "title": "School Pupil Leader (SPL)",
+      "group": null,
+      "contested": false,
+      "candidates": [
+        { "name": "Navadeep", "className": "", "photo": "" }
+      ]
+    },
+    {
+      "title": "Assistant School Pupil Leader (Asst. SPL)",
+      "group": null,
+      "contested": true,
+      "candidates": [
+        { "name": "B. Chaitrika", "className": "", "photo": "images/candidates/chaitrika.jpg" },
+        { "name": "K. Harshitha", "className": "", "photo": "images/candidates/harshitha.jpg" },
+        { "name": "K. Nandini", "className": "", "photo": "images/candidates/nandini.jpg" },
+        { "name": "G. Ramya", "className": "", "photo": "images/candidates/ramya.jpg" }
+      ]
+    },
+    {
+      "title": "Captain",
+      "group": "Sathya Group",
+      "contested": true,
+      "candidates": [
+        { "name": "D. Anamika", "className": "", "photo": "images/candidates/anamika.jpg" },
+        { "name": "Ch. Renu Teja Sri", "className": "", "photo": "images/candidates/renu-teja-sri.jpg" }
+      ]
+    },
+    {
+      "title": "Vice Captain",
+      "group": "Sathya Group",
+      "contested": false,
+      "candidates": [
+        { "name": "B. Hinduja", "className": "", "photo": "" }
+      ]
+    },
+    {
+      "title": "Captain",
+      "group": "Dhaya Group",
+      "contested": false,
+      "candidates": [
+        { "name": "J. Ganesh", "className": "", "photo": "" }
+      ]
+    },
+    {
+      "title": "Captain",
+      "group": "Saralatha Group",
+      "contested": false,
+      "candidates": [
+        { "name": "J. Bhanu Prakash", "className": "", "photo": "" }
+      ]
+    },
+    {
+      "title": "Vice Captain",
+      "group": "Saralatha Group",
+      "contested": true,
+      "candidates": [
+        { "name": "L. Sai Laxmi", "className": "", "photo": "images/candidates/sai-laxmi.jpg" },
+        { "name": "V. Pavani", "className": "", "photo": "images/candidates/pavani.jpg" }
+      ]
+    },
+    {
+      "title": "Vice Captain",
+      "group": "Pavithratha Group",
+      "contested": false,
+      "candidates": [
+        { "name": "V. Laxmi Soumya", "className": "", "photo": "" }
+      ]
+    }
+  ]
+}

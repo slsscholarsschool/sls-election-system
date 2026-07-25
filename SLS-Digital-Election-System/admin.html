@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin | SLS Digital Election System</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header id="site-header" class="site-header"></header>
+
+<main>
+  <div class="wrap">
+
+    <!-- Login -->
+    <section id="login-section">
+      <div class="hero" style="padding-top:8px;">
+        <div class="eyebrow">Election Committee</div>
+        <h1>Admin Sign In</h1>
+      </div>
+      <div class="card form-narrow">
+        <div id="login-alert"></div>
+        <form id="login-form">
+          <div class="field">
+            <label for="username">Username</label>
+            <input type="text" id="username" autocomplete="username" required>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input type="password" id="password" autocomplete="current-password" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Sign In</button>
+        </form>
+        <p class="field-help" style="margin-top:14px;">Default: <span class="mono">admin</span> / <span class="mono">sls@election2026</span> &mdash; change this after first login under Settings.</p>
+      </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard-section" style="display:none;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;flex-wrap:wrap;gap:12px;">
+        <div>
+          <div class="eyebrow" style="font-family:var(--font-mono);font-size:0.75rem;color:var(--gold);text-transform:uppercase;letter-spacing:0.1em;">Election Committee</div>
+          <h1 style="margin-bottom:0;">Admin Dashboard</h1>
+        </div>
+        <button id="logout-btn" class="btn btn-outline btn-sm">Log Out</button>
+      </div>
+
+      <div class="admin-grid">
+        <nav class="admin-tabs">
+          <button class="admin-tab active" data-tab="overview">Overview</button>
+          <button class="admin-tab" data-tab="ballot">Positions &amp; Candidates</button>
+          <button class="admin-tab" data-tab="results">Live Results</button>
+          <button class="admin-tab" data-tab="settings">Settings</button>
+        </nav>
+
+        <div class="admin-content">
+          <div class="admin-panel active" id="panel-overview"></div>
+          <div class="admin-panel" id="panel-ballot"></div>
+          <div class="admin-panel" id="panel-results"></div>
+          <div class="admin-panel" id="panel-settings"></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="js/app.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
