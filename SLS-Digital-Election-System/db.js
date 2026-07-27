@@ -13,7 +13,10 @@ if (!process.env.DATABASE_URL) {
 const useSSL = !/localhost|127\.0\.0\.1/.test(process.env.DATABASE_URL);
 const pool = new Pool({
   connectionString: process.env.DATABASE_URL,
-  ssl: useSSL ? { rejectUnauthorized: false } : false
+  ssl: useSSL ? { rejectUnauthorized: false } : false,
+  max: 20,                      // handle a burst of voters submitting at once
+  idleTimeoutMillis: 30000,
+  connectionTimeoutMillis: 10000
 });
 
 async function init() {
