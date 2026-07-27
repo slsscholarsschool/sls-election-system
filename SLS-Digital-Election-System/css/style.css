@@ -76,6 +76,8 @@ p { margin: 0 0 1em; color: var(--ink-soft); }
   justify-content: space-between;
   padding-top: 16px;
   padding-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 .brand {
   display: flex;
@@ -99,7 +101,7 @@ p { margin: 0 0 1em; color: var(--ink-soft); }
 .brand-text .school { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; }
 .brand-text .tagline { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--orange-light); }
 
-.site-nav { display: flex; gap: 4px; align-items: center; }
+.site-nav { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
 .site-nav a {
   text-decoration: none;
   color: var(--paper-white);
@@ -110,6 +112,10 @@ p { margin: 0 0 1em; color: var(--ink-soft); }
   transition: background 0.15s ease;
 }
 .site-nav a:hover, .site-nav a[aria-current="page"] { background: rgba(255,255,255,0.1); }
+
+@media (max-width: 480px) {
+  .site-nav a { padding: 6px 10px; font-size: 0.85rem; }
+}
 
 main { padding: 48px 0 80px; }
 
@@ -417,7 +423,6 @@ hr.rule { border: none; border-top: 1px solid var(--line); margin: 28px 0; }
 @media (max-width: 720px) {
   .admin-grid { grid-template-columns: 1fr; }
   .admin-tabs { flex-direction: row; overflow-x: auto; position: static; }
-  .site-nav { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
